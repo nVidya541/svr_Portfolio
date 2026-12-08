@@ -1,4 +1,4 @@
-# Agentic Sales Operations Copilot
+# Agentic Sales Operations Agent
 
 A portfolio project demonstrating the core architecture of an enterprise agent:
 

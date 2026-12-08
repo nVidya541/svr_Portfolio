@@ -22,8 +22,8 @@ See `project/README.md`.
 
 ## Resume
 
-Compile `resume/SriVidya_Narala_Salesforce.tex` with XeLaTeX or pdfLaTeX.
+Compile `resume/resume.tex` with XeLaTeX or pdfLaTeX.
 
 ```bash
-pdflatex -output-directory=resume resume/SriVidya_Narala_Salesforce.tex
+pdflatex -output-directory=resume resume/resume.tex
 ```
