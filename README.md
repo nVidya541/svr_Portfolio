@@ -20,10 +20,3 @@ The included workflow deploys the repository root on pushes to `main`.
 
 See `project/README.md`.
 
-## Resume
-
-Compile `resume/resume.tex` with XeLaTeX or pdfLaTeX.
-
-```bash
-pdflatex -output-directory=resume resume/resume.tex
-```
