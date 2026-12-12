@@ -4,3 +4,5 @@ __pycache__/
 *.aux
 *.log
 *.out
+/book-discovery/
+/hidden-spots/

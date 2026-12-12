@@ -102,11 +102,11 @@
         <div class="project-info">
           <span class="tag">Flagship portfolio build</span>
           <h3>Agentic Sales Operations Agent</h3>
-          <p>A Salesforce-inspired production agent that answers sales questions, retrieves grounded account knowledge, records CRM updates, and escalates low-confidence requests.</p>
+          <p>A Salesforce-inspired prototype using a small synthetic dataset to demonstrate grounded account lookup, confidence thresholds, and human-approval patterns.</p>
           <ul class="project-list">
-            <li>LangGraph state machine with intent routing, RAG retrieval, confidence scoring, and human review</li>
-            <li>MCP-style tool contracts for account lookup, opportunity updates, ticket creation, and escalation</li>
-            <li>FastAPI backend, conversation memory, evaluation set, trace logs, Docker, and CI/CD</li>
+            <li>FastAPI service with traceable retrieval and sample account/renewal policy records</li>
+            <li>Tool-call contracts and approval-gated actions are illustrative; no real Salesforce system is connected</li>
+            <li>Focused tests cover the prototype API and low-confidence response behavior</li>
           </ul>
           <div class="tech-row"><span>Python</span><span>LangChain</span><span>LangGraph</span><span>FastAPI</span><span>MCP</span><span>RAG</span><span>Docker</span></div>
           <a class="text-link" href="project/">Explore implementation →</a>
@@ -117,6 +117,27 @@
             <div>Customer request</div><i>↓</i><div>Intent + context</div><i>↓</i><div>Retrieve + reason</div><i>↓</i><div class="highlight">Tool / escalate</div>
           </div>
         </div>
+      </div>
+    </section>
+
+    <section class="section" id="more-projects">
+      <div class="section-heading">
+        <p class="eyebrow">Applied AI projects</p>
+        <h2>Research into useful experiences.</h2>
+      </div>
+      <div class="skill-grid">
+        <article>
+          <h3>Folio · Book Discovery</h3>
+          <p>React and FastAPI book discovery with catalog ratings, optional authorized bestseller lists, LangGraph reading guides, first-party reviews, and a trainable PyTorch reader-preference model.</p>
+          <a class="text-link" href="https://nvidya541.github.io/folio-book-discovery/" target="_blank" rel="noreferrer">Open live demo →</a>
+          <a class="text-link" href="https://github.com/nVidya541/folio-book-discovery" target="_blank" rel="noreferrer">View project repository →</a>
+        </article>
+        <article>
+          <h3>Elsewhere · Hidden Places</h3>
+          <p>React and FastAPI destination discovery using OpenStreetMap, source-linked local features, community tips, LangGraph context guides, and an optional PyTorch relevance ranker.</p>
+          <a class="text-link" href="https://nvidya541.github.io/elsewhere-hidden-spots/" target="_blank" rel="noreferrer">Open live demo →</a>
+          <a class="text-link" href="https://github.com/nVidya541/elsewhere-hidden-spots" target="_blank" rel="noreferrer">View project repository →</a>
+        </article>
       </div>
     </section>
 
